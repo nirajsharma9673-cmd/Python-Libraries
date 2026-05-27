@@ -5,8 +5,8 @@ My learning notebooks for ML data science libraries.
 ## Libraries Covered
 -  NumPy — arrays, broadcasting, linear algebra
 -  Pandas — DataFrames, cleaning, merging, groupby
--  Matplotlib — coming soon
--  Seaborn — coming soon
+-  Matplotlib 
+-  Seaborn 
 
 ## Projects
 -  Countries Analysis — 194 countries, 64 columns
